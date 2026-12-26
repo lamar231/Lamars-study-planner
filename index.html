@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Study Planner</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container">
+            <span class="navbar-brand h1">Lamar's Study Planner</span>
+        </div>
+    </nav>
+
+    <div class="container main-box mt-4">
+        <h2>Add a study task</h2>
+        <form>
+            <div class="row">
+                <div class="col-md mb-2">
+                    <input type="text" id="taskName" class="form-control" placeholder="Task name">
+                </div>
+                <div class="col-md-3 mb-2">
+                    <select id="subject" class="form-select">
+                        <option>SCIENCE</option>
+                        <option>PHYSICS</option>
+                        <option>CHEMISTRY</option>
+                        <option>MATH</option>
+                    </select>
+                </div>
+                <div class="col-md-3 mb-2">
+                    <input type="date" id="dueDate" class="form-control">
+                </div>
+                <div class="col-md-auto mb-2">
+                    <button type="button" class="btn btn-primary" onclick="addTask()">Add Task</button>
+                </div>
+            </div>
+            <p class="text-danger" id="errorMsg"></p>
+        </form>
